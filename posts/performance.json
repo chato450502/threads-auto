@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-23T07:23:16.158141+09:00",
+  "generated_at": "2026-11-30T08:04:04.158200+09:00",
   "per_kata": {
     "contrast-hook-mechanism": {
       "samples": [
         {
           "slot_key": "2026-08-31 15:00",
           "root_id": "18107461415596270",
-          "views": 599,
+          "views": 600,
           "likes": 1,
           "replies": 3,
           "reposts": 0
@@ -14,7 +14,7 @@
         {
           "slot_key": "2026-09-02 09:00",
           "root_id": "17918729493220349",
-          "views": 4590,
+          "views": 4605,
           "likes": 7,
           "replies": 4,
           "reposts": 0
@@ -22,7 +22,7 @@
         {
           "slot_key": "2026-09-03 21:00",
           "root_id": "17904227826486225",
-          "views": 4467,
+          "views": 4469,
           "likes": 10,
           "replies": 4,
           "reposts": 0
@@ -30,7 +30,7 @@
         {
           "slot_key": "2026-09-05 15:00",
           "root_id": "18111705332114811",
-          "views": 38331,
+          "views": 38334,
           "likes": 56,
           "replies": 4,
           "reposts": 1
@@ -38,7 +38,7 @@
         {
           "slot_key": "2026-09-08 15:00",
           "root_id": "18112231604326258",
-          "views": 779,
+          "views": 781,
           "likes": 1,
           "replies": 4,
           "reposts": 0
@@ -46,7 +46,7 @@
         {
           "slot_key": "2026-09-10 09:00",
           "root_id": "17880563358689087",
-          "views": 137,
+          "views": 139,
           "likes": 1,
           "replies": 4,
           "reposts": 0
@@ -54,7 +54,7 @@
         {
           "slot_key": "2026-09-11 21:00",
           "root_id": "18104914891933359",
-          "views": 729,
+          "views": 731,
           "likes": 1,
           "replies": 4,
           "reposts": 0
@@ -62,7 +62,7 @@
         {
           "slot_key": "2026-09-12 21:00",
           "root_id": "18352708276175487",
-          "views": 26,
+          "views": 28,
           "likes": 0,
           "replies": 4,
           "reposts": 0
@@ -70,7 +70,7 @@
         {
           "slot_key": "2026-09-14 09:00",
           "root_id": "18097135049387578",
-          "views": 60,
+          "views": 62,
           "likes": 0,
           "replies": 4,
           "reposts": 0
@@ -78,7 +78,7 @@
         {
           "slot_key": "2026-09-16 21:00",
           "root_id": "18461056828137838",
-          "views": 1105,
+          "views": 1107,
           "likes": 3,
           "replies": 4,
           "reposts": 0
@@ -86,7 +86,7 @@
         {
           "slot_key": "2026-09-18 21:00",
           "root_id": "18069915248576415",
-          "views": 800,
+          "views": 802,
           "likes": 3,
           "replies": 4,
           "reposts": 0
@@ -94,7 +94,7 @@
         {
           "slot_key": "2026-11-09 15:00",
           "root_id": "17915067612516420",
-          "views": 274,
+          "views": 278,
           "likes": 1,
           "replies": 4,
           "reposts": 0
@@ -102,7 +102,7 @@
         {
           "slot_key": "2026-11-11 21:00",
           "root_id": "18098669630234765",
-          "views": 24,
+          "views": 28,
           "likes": 0,
           "replies": 4,
           "reposts": 0
@@ -110,7 +110,7 @@
         {
           "slot_key": "2026-11-13 21:00",
           "root_id": "18100180544395279",
-          "views": 35,
+          "views": 40,
           "likes": 1,
           "replies": 4,
           "reposts": 0
@@ -118,7 +118,7 @@
         {
           "slot_key": "2026-11-15 21:00",
           "root_id": "18158099482525812",
-          "views": 15,
+          "views": 21,
           "likes": 0,
           "replies": 4,
           "reposts": 0
@@ -126,7 +126,7 @@
         {
           "slot_key": "2026-11-17 21:00",
           "root_id": "18063055352550660",
-          "views": 9,
+          "views": 13,
           "likes": 0,
           "replies": 4,
           "reposts": 0
@@ -134,23 +134,47 @@
         {
           "slot_key": "2026-11-20 21:00",
           "root_id": "18088579190319788",
-          "views": 7,
+          "views": 11,
           "likes": 0,
           "replies": 3,
           "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-23 21:00",
+          "root_id": "18088753058711562",
+          "views": 39,
+          "likes": 1,
+          "replies": 3,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-26 21:00",
+          "root_id": "18225276472355868",
+          "views": 40,
+          "likes": 1,
+          "replies": 4,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-29 21:00",
+          "root_id": "18121754959973268",
+          "views": 9,
+          "likes": 0,
+          "replies": 4,
+          "reposts": 0
         }
       ],
-      "post_count": 17,
-      "avg_views": 3058.1,
-      "avg_likes": 5.0,
-      "total_views": 51987
+      "post_count": 20,
+      "avg_views": 2606.8,
+      "avg_likes": 4.3,
+      "total_views": 52137
     },
     "declarative-bullet-summary": {
       "samples": [
         {
           "slot_key": "2026-08-31 21:00",
           "root_id": "18204049273371938",
-          "views": 8788,
+          "views": 8791,
           "likes": 79,
           "replies": 1,
           "reposts": 2
@@ -158,7 +182,7 @@
         {
           "slot_key": "2026-09-02 15:00",
           "root_id": "17953033632251044",
-          "views": 9020,
+          "views": 9023,
           "likes": 36,
           "replies": 2,
           "reposts": 0
@@ -166,7 +190,7 @@
         {
           "slot_key": "2026-09-04 09:00",
           "root_id": "18146490739555796",
-          "views": 32045,
+          "views": 32048,
           "likes": 112,
           "replies": 2,
           "reposts": 0
@@ -174,7 +198,7 @@
         {
           "slot_key": "2026-09-07 09:00",
           "root_id": "18427671904145263",
-          "views": 22255,
+          "views": 22257,
           "likes": 48,
           "replies": 2,
           "reposts": 1
@@ -182,7 +206,7 @@
         {
           "slot_key": "2026-09-08 21:00",
           "root_id": "18066575840771835",
-          "views": 234,
+          "views": 236,
           "likes": 1,
           "replies": 2,
           "reposts": 0
@@ -190,7 +214,7 @@
         {
           "slot_key": "2026-09-10 15:00",
           "root_id": "18189481120404001",
-          "views": 186,
+          "views": 188,
           "likes": 1,
           "replies": 2,
           "reposts": 0
@@ -198,7 +222,7 @@
         {
           "slot_key": "2026-09-12 09:00",
           "root_id": "18114038951021230",
-          "views": 968,
+          "views": 971,
           "likes": 29,
           "replies": 2,
           "reposts": 0
@@ -206,7 +230,7 @@
         {
           "slot_key": "2026-09-13 21:00",
           "root_id": "18002270477793876",
-          "views": 544,
+          "views": 546,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -214,7 +238,7 @@
         {
           "slot_key": "2026-09-15 09:00",
           "root_id": "18390575746207326",
-          "views": 2076,
+          "views": 2078,
           "likes": 3,
           "replies": 2,
           "reposts": 0
@@ -222,7 +246,7 @@
         {
           "slot_key": "2026-09-17 15:00",
           "root_id": "17983052031094385",
-          "views": 1943,
+          "views": 1946,
           "likes": 4,
           "replies": 2,
           "reposts": 0
@@ -230,7 +254,7 @@
         {
           "slot_key": "2026-11-10 09:00",
           "root_id": "18185302357454691",
-          "views": 1544,
+          "views": 1570,
           "likes": 3,
           "replies": 2,
           "reposts": 0
@@ -238,7 +262,7 @@
         {
           "slot_key": "2026-11-12 15:00",
           "root_id": "18036888668887090",
-          "views": 27,
+          "views": 35,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -246,7 +270,7 @@
         {
           "slot_key": "2026-11-14 15:00",
           "root_id": "18120497911983956",
-          "views": 734,
+          "views": 744,
           "likes": 2,
           "replies": 2,
           "reposts": 0
@@ -254,7 +278,7 @@
         {
           "slot_key": "2026-11-16 15:00",
           "root_id": "18115368290034186",
-          "views": 51,
+          "views": 55,
           "likes": 1,
           "replies": 2,
           "reposts": 0
@@ -262,7 +286,7 @@
         {
           "slot_key": "2026-11-18 21:00",
           "root_id": "17916417918558050",
-          "views": 42,
+          "views": 47,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -270,23 +294,39 @@
         {
           "slot_key": "2026-11-21 21:00",
           "root_id": "18657516682009353",
-          "views": 155,
+          "views": 160,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-24 21:00",
+          "root_id": "18647413351031819",
+          "views": 13,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-27 21:00",
+          "root_id": "18077045468592087",
+          "views": 84,
           "likes": 0,
           "replies": 2,
           "reposts": 0
         }
       ],
-      "post_count": 16,
-      "avg_views": 5038.2,
-      "avg_likes": 19.9,
-      "total_views": 80612
+      "post_count": 18,
+      "avg_views": 4488.4,
+      "avg_likes": 17.7,
+      "total_views": 80792
     },
     "gap-list-comparison": {
       "samples": [
         {
           "slot_key": "2026-09-01 09:00",
           "root_id": "17902052988560871",
-          "views": 1481,
+          "views": 1483,
           "likes": 1,
           "replies": 1,
           "reposts": 0
@@ -294,7 +334,7 @@
         {
           "slot_key": "2026-09-02 21:00",
           "root_id": "18006531545974936",
-          "views": 11292,
+          "views": 11293,
           "likes": 9,
           "replies": 1,
           "reposts": 0
@@ -302,15 +342,15 @@
         {
           "slot_key": "2026-09-04 15:00",
           "root_id": "18123759928863927",
-          "views": 1263,
-          "likes": 2,
+          "views": 1268,
+          "likes": 3,
           "replies": 1,
           "reposts": 0
         },
         {
           "slot_key": "2026-09-07 15:00",
           "root_id": "18103133540616792",
-          "views": 904,
+          "views": 906,
           "likes": 4,
           "replies": 1,
           "reposts": 0
@@ -318,7 +358,7 @@
         {
           "slot_key": "2026-09-09 09:00",
           "root_id": "18014286623943709",
-          "views": 22,
+          "views": 24,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -326,7 +366,7 @@
         {
           "slot_key": "2026-09-10 21:00",
           "root_id": "18113035096956165",
-          "views": 362,
+          "views": 364,
           "likes": 3,
           "replies": 2,
           "reposts": 0
@@ -334,7 +374,7 @@
         {
           "slot_key": "2026-09-12 15:00",
           "root_id": "17987154348053161",
-          "views": 3458,
+          "views": 3460,
           "likes": 12,
           "replies": 2,
           "reposts": 0
@@ -342,7 +382,7 @@
         {
           "slot_key": "2026-09-13 15:00",
           "root_id": "18119492900297260",
-          "views": 420,
+          "views": 422,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -350,7 +390,7 @@
         {
           "slot_key": "2026-09-15 21:00",
           "root_id": "17919227961436495",
-          "views": 408,
+          "views": 410,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -358,7 +398,7 @@
         {
           "slot_key": "2026-09-17 21:00",
           "root_id": "18170055493459751",
-          "views": 623,
+          "views": 625,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -366,7 +406,7 @@
         {
           "slot_key": "2026-11-08 15:00",
           "root_id": "18152168578538777",
-          "views": 5576,
+          "views": 5578,
           "likes": 14,
           "replies": 1,
           "reposts": 0
@@ -374,15 +414,15 @@
         {
           "slot_key": "2026-11-10 15:00",
           "root_id": "17877511128636589",
-          "views": 13534,
-          "likes": 9,
+          "views": 13627,
+          "likes": 10,
           "replies": 2,
           "reposts": 0
         },
         {
           "slot_key": "2026-11-12 21:00",
           "root_id": "17996300316063509",
-          "views": 47,
+          "views": 50,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -390,7 +430,7 @@
         {
           "slot_key": "2026-11-14 21:00",
           "root_id": "18077580665725180",
-          "views": 299,
+          "views": 311,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -398,23 +438,23 @@
         {
           "slot_key": "2026-11-16 21:00",
           "root_id": "18100098875407105",
-          "views": 98,
+          "views": 104,
           "likes": 0,
           "replies": 1,
           "reposts": 0
         }
       ],
       "post_count": 15,
-      "avg_views": 2652.5,
-      "avg_likes": 3.6,
-      "total_views": 39787
+      "avg_views": 2661.7,
+      "avg_likes": 3.7,
+      "total_views": 39925
     },
     "reframe-pair-list": {
       "samples": [
         {
           "slot_key": "2026-09-01 15:00",
           "root_id": "18190008166393820",
-          "views": 1528,
+          "views": 1529,
           "likes": 2,
           "replies": 1,
           "reposts": 0
@@ -422,7 +462,7 @@
         {
           "slot_key": "2026-09-03 09:00",
           "root_id": "18121501495910297",
-          "views": 3895,
+          "views": 3896,
           "likes": 15,
           "replies": 1,
           "reposts": 0
@@ -430,7 +470,7 @@
         {
           "slot_key": "2026-09-04 21:00",
           "root_id": "18085695707272024",
-          "views": 1671,
+          "views": 1673,
           "likes": 4,
           "replies": 1,
           "reposts": 0
@@ -438,7 +478,7 @@
         {
           "slot_key": "2026-09-07 21:00",
           "root_id": "18167543836462819",
-          "views": 265,
+          "views": 267,
           "likes": 2,
           "replies": 1,
           "reposts": 0
@@ -446,7 +486,7 @@
         {
           "slot_key": "2026-09-09 15:00",
           "root_id": "18128111458786302",
-          "views": 1241,
+          "views": 1243,
           "likes": 5,
           "replies": 2,
           "reposts": 0
@@ -454,7 +494,7 @@
         {
           "slot_key": "2026-09-11 09:00",
           "root_id": "18163436506466422",
-          "views": 320,
+          "views": 322,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -462,7 +502,7 @@
         {
           "slot_key": "2026-09-14 15:00",
           "root_id": "18078996584708908",
-          "views": 103,
+          "views": 105,
           "likes": 0,
           "replies": 1,
           "reposts": 0
@@ -470,23 +510,23 @@
         {
           "slot_key": "2026-09-15 15:00",
           "root_id": "18158592937499747",
-          "views": 580,
+          "views": 582,
           "likes": 1,
           "replies": 1,
           "reposts": 0
         }
       ],
       "post_count": 8,
-      "avg_views": 1200.4,
+      "avg_views": 1202.1,
       "avg_likes": 3.6,
-      "total_views": 9603
+      "total_views": 9617
     },
     "title-subtitle-education": {
       "samples": [
         {
           "slot_key": "2026-09-01 21:00",
           "root_id": "18108926903142580",
-          "views": 34458,
+          "views": 34469,
           "likes": 63,
           "replies": 6,
           "reposts": 0
@@ -494,7 +534,7 @@
         {
           "slot_key": "2026-09-03 15:00",
           "root_id": "18101636984001571",
-          "views": 45310,
+          "views": 45750,
           "likes": 112,
           "replies": 7,
           "reposts": 0
@@ -502,15 +542,15 @@
         {
           "slot_key": "2026-09-05 09:00",
           "root_id": "17980239696070321",
-          "views": 57307,
-          "likes": 166,
+          "views": 59056,
+          "likes": 167,
           "replies": 8,
           "reposts": 1
         },
         {
           "slot_key": "2026-09-08 09:00",
           "root_id": "17911434648456845",
-          "views": 1037,
+          "views": 1039,
           "likes": 2,
           "replies": 8,
           "reposts": 0
@@ -518,7 +558,7 @@
         {
           "slot_key": "2026-09-09 21:00",
           "root_id": "18155143438507697",
-          "views": 1669,
+          "views": 1671,
           "likes": 0,
           "replies": 8,
           "reposts": 0
@@ -526,7 +566,7 @@
         {
           "slot_key": "2026-09-11 15:00",
           "root_id": "18029993639894803",
-          "views": 10915,
+          "views": 10917,
           "likes": 42,
           "replies": 6,
           "reposts": 2
@@ -534,7 +574,7 @@
         {
           "slot_key": "2026-09-13 09:00",
           "root_id": "17902765581594384",
-          "views": 1757,
+          "views": 1759,
           "likes": 1,
           "replies": 8,
           "reposts": 0
@@ -542,7 +582,7 @@
         {
           "slot_key": "2026-09-14 21:00",
           "root_id": "18143128087575506",
-          "views": 57,
+          "views": 59,
           "likes": 0,
           "replies": 6,
           "reposts": 0
@@ -550,7 +590,7 @@
         {
           "slot_key": "2026-09-16 15:00",
           "root_id": "17902085409593152",
-          "views": 221,
+          "views": 223,
           "likes": 0,
           "replies": 7,
           "reposts": 0
@@ -558,7 +598,7 @@
         {
           "slot_key": "2026-09-18 15:00",
           "root_id": "18101418887628794",
-          "views": 2138,
+          "views": 2141,
           "likes": 2,
           "replies": 7,
           "reposts": 0
@@ -566,7 +606,7 @@
         {
           "slot_key": "2026-11-09 09:00",
           "root_id": "18105971369649749",
-          "views": 5727,
+          "views": 5775,
           "likes": 14,
           "replies": 7,
           "reposts": 0
@@ -574,7 +614,7 @@
         {
           "slot_key": "2026-11-11 15:00",
           "root_id": "18242080861316456",
-          "views": 66,
+          "views": 71,
           "likes": 0,
           "replies": 6,
           "reposts": 0
@@ -582,7 +622,7 @@
         {
           "slot_key": "2026-11-13 15:00",
           "root_id": "17998866828120840",
-          "views": 252,
+          "views": 259,
           "likes": 1,
           "replies": 7,
           "reposts": 0
@@ -590,7 +630,7 @@
         {
           "slot_key": "2026-11-15 15:00",
           "root_id": "17957940084292842",
-          "views": 1244,
+          "views": 1263,
           "likes": 4,
           "replies": 7,
           "reposts": 0
@@ -598,7 +638,7 @@
         {
           "slot_key": "2026-11-17 15:00",
           "root_id": "18008357004006894",
-          "views": 7847,
+          "views": 7859,
           "likes": 14,
           "replies": 6,
           "reposts": 0
@@ -606,7 +646,7 @@
         {
           "slot_key": "2026-11-19 21:00",
           "root_id": "18097226165176908",
-          "views": 314,
+          "views": 325,
           "likes": 1,
           "replies": 8,
           "reposts": 0
@@ -614,23 +654,39 @@
         {
           "slot_key": "2026-11-22 21:00",
           "root_id": "17964934658998704",
-          "views": 481,
-          "likes": 1,
+          "views": 771,
+          "likes": 2,
           "replies": 7,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-25 21:00",
+          "root_id": "18162124252572346",
+          "views": 15,
+          "likes": 0,
+          "replies": 8,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-28 21:00",
+          "root_id": "18167009482497914",
+          "views": 321,
+          "likes": 1,
+          "replies": 8,
           "reposts": 0
         }
       ],
-      "post_count": 17,
-      "avg_views": 10047.1,
-      "avg_likes": 24.9,
-      "total_views": 170800
+      "post_count": 19,
+      "avg_views": 9144.4,
+      "avg_likes": 22.4,
+      "total_views": 173743
     },
     "parallel-compare-authority-cta": {
       "samples": [
         {
           "slot_key": "2026-09-16 09:00",
           "root_id": "18140164060614429",
-          "views": 2251,
+          "views": 2253,
           "likes": 1,
           "replies": 2,
           "reposts": 0
@@ -638,7 +694,7 @@
         {
           "slot_key": "2026-09-17 09:00",
           "root_id": "18627581521060225",
-          "views": 914,
+          "views": 916,
           "likes": 4,
           "replies": 2,
           "reposts": 0
@@ -646,7 +702,7 @@
         {
           "slot_key": "2026-09-18 09:00",
           "root_id": "18100972181576241",
-          "views": 1510,
+          "views": 1512,
           "likes": 7,
           "replies": 6,
           "reposts": 0
@@ -654,7 +710,7 @@
         {
           "slot_key": "2026-11-07 21:00",
           "root_id": "18121490317908432",
-          "views": 203,
+          "views": 205,
           "likes": 1,
           "replies": 2,
           "reposts": 0
@@ -662,7 +718,7 @@
         {
           "slot_key": "2026-11-08 21:00",
           "root_id": "17873387937646651",
-          "views": 536,
+          "views": 538,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -670,7 +726,7 @@
         {
           "slot_key": "2026-11-09 21:00",
           "root_id": "17956718217282818",
-          "views": 303,
+          "views": 306,
           "likes": 1,
           "replies": 1,
           "reposts": 0
@@ -678,23 +734,23 @@
         {
           "slot_key": "2026-11-10 21:00",
           "root_id": "18111350252337527",
-          "views": 75,
+          "views": 77,
           "likes": 1,
           "replies": 2,
           "reposts": 0
         }
       ],
       "post_count": 7,
-      "avg_views": 827.4,
+      "avg_views": 829.6,
       "avg_likes": 2.1,
-      "total_views": 5792
+      "total_views": 5807
     },
     "table-only-hook-absolution-cta": {
       "samples": [
         {
           "slot_key": "2026-11-11 09:00",
           "root_id": "18610424647066274",
-          "views": 6129,
+          "views": 6139,
           "likes": 19,
           "replies": 2,
           "reposts": 0
@@ -702,7 +758,7 @@
         {
           "slot_key": "2026-11-12 09:00",
           "root_id": "17994698229025910",
-          "views": 375,
+          "views": 379,
           "likes": 4,
           "replies": 2,
           "reposts": 0
@@ -710,7 +766,7 @@
         {
           "slot_key": "2026-11-13 09:00",
           "root_id": "18139174279637378",
-          "views": 59,
+          "views": 62,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -718,7 +774,7 @@
         {
           "slot_key": "2026-11-14 09:00",
           "root_id": "18081319130729504",
-          "views": 2604,
+          "views": 2607,
           "likes": 5,
           "replies": 2,
           "reposts": 0
@@ -726,7 +782,7 @@
         {
           "slot_key": "2026-11-15 09:00",
           "root_id": "17926172766445582",
-          "views": 6032,
+          "views": 6042,
           "likes": 31,
           "replies": 2,
           "reposts": 0
@@ -734,7 +790,7 @@
         {
           "slot_key": "2026-11-16 09:00",
           "root_id": "18022814477730234",
-          "views": 949,
+          "views": 953,
           "likes": 4,
           "replies": 2,
           "reposts": 0
@@ -742,7 +798,7 @@
         {
           "slot_key": "2026-11-17 09:00",
           "root_id": "18455656054121431",
-          "views": 433,
+          "views": 438,
           "likes": 4,
           "replies": 2,
           "reposts": 0
@@ -750,7 +806,7 @@
         {
           "slot_key": "2026-11-18 15:00",
           "root_id": "17924380161461769",
-          "views": 23,
+          "views": 28,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -758,7 +814,7 @@
         {
           "slot_key": "2026-11-19 15:00",
           "root_id": "18433809802148163",
-          "views": 10,
+          "views": 14,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -766,7 +822,7 @@
         {
           "slot_key": "2026-11-20 15:00",
           "root_id": "17994325722077470",
-          "views": 16,
+          "views": 21,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -774,7 +830,7 @@
         {
           "slot_key": "2026-11-21 15:00",
           "root_id": "18132202639867658",
-          "views": 11,
+          "views": 15,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -782,23 +838,79 @@
         {
           "slot_key": "2026-11-22 15:00",
           "root_id": "18101817134395899",
-          "views": 79,
+          "views": 99,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-23 15:00",
+          "root_id": "18108102308366228",
+          "views": 22,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-24 15:00",
+          "root_id": "18120582359585995",
+          "views": 4689,
+          "likes": 4,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-25 15:00",
+          "root_id": "17999987814028715",
+          "views": 101,
+          "likes": 1,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-26 15:00",
+          "root_id": "17891186673486405",
+          "views": 18,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-27 15:00",
+          "root_id": "18091255106305888",
+          "views": 18,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-28 15:00",
+          "root_id": "18042455540903893",
+          "views": 5498,
+          "likes": 11,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-29 15:00",
+          "root_id": "18136125877756988",
+          "views": 14,
           "likes": 0,
           "replies": 2,
           "reposts": 0
         }
       ],
-      "post_count": 12,
-      "avg_views": 1393.3,
-      "avg_likes": 5.6,
-      "total_views": 16720
+      "post_count": 19,
+      "avg_views": 1429.3,
+      "avg_likes": 4.4,
+      "total_views": 27157
     },
     "dual-definition-columns-misread-cta": {
       "samples": [
         {
           "slot_key": "2026-11-18 09:00",
           "root_id": "18121668340991852",
-          "views": 3,
+          "views": 7,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -806,7 +918,7 @@
         {
           "slot_key": "2026-11-19 09:00",
           "root_id": "18118062779020757",
-          "views": 144,
+          "views": 149,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -814,7 +926,7 @@
         {
           "slot_key": "2026-11-20 09:00",
           "root_id": "18390158929226698",
-          "views": 113,
+          "views": 129,
           "likes": 3,
           "replies": 2,
           "reposts": 0
@@ -822,7 +934,7 @@
         {
           "slot_key": "2026-11-21 09:00",
           "root_id": "18114721355142281",
-          "views": 66,
+          "views": 70,
           "likes": 0,
           "replies": 2,
           "reposts": 0
@@ -830,16 +942,72 @@
         {
           "slot_key": "2026-11-22 09:00",
           "root_id": "18011597846785905",
+          "views": 20,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-23 09:00",
+          "root_id": "17888807784502615",
+          "views": 22,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-24 09:00",
+          "root_id": "18115421720135257",
+          "views": 89,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-25 09:00",
+          "root_id": "18643471726032802",
+          "views": 16,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-26 09:00",
+          "root_id": "18001008675059558",
+          "views": 109,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-27 09:00",
+          "root_id": "18165180385441833",
+          "views": 74,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-28 09:00",
+          "root_id": "17991159569882841",
+          "views": 51,
+          "likes": 0,
+          "replies": 2,
+          "reposts": 0
+        },
+        {
+          "slot_key": "2026-11-29 09:00",
+          "root_id": "18120683870468552",
           "views": 10,
           "likes": 0,
           "replies": 2,
           "reposts": 0
         }
       ],
-      "post_count": 5,
-      "avg_views": 67.2,
-      "avg_likes": 0.6,
-      "total_views": 336
+      "post_count": 12,
+      "avg_views": 62.2,
+      "avg_likes": 0.2,
+      "total_views": 746
     }
   }
 }
