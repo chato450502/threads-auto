@@ -3367,8 +3367,14 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18139708039738943",
+      "18117138548071215",
+      "18658335883015280",
+      "18656383069030969",
+      "18144614479615563"
+    ],
     "error": null,
     "created_at": "2026-12-02T23:46:02.299107+09:00"
   },
