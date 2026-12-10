@@ -3810,8 +3810,13 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18032705330867959",
+      "17875957824648456",
+      "18000140439111849",
+      "18080879915751562"
+    ],
     "error": null,
     "created_at": "2026-12-08T14:57:40.781717+09:00"
   },
