@@ -2187,6 +2187,13 @@
         "18104342468439838"
       ],
       "posted_at": "2026-12-14T09:00:51.923893+09:00"
+    },
+    "2026-12-14 15:00": {
+      "status": "in_progress",
+      "post_id": "gen-2026-12-14T1500",
+      "posted_ids": [],
+      "attempts": 1,
+      "error": "連投0/4本で中断: HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Atg_Dd9CWzwcrOsy3WeTzNm\"}}"
     }
   }
 }

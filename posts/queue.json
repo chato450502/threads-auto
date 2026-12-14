@@ -4120,9 +4120,9 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "pending",
+    "status": "in_progress",
     "posted_ids": [],
-    "error": null,
+    "error": "連投0/4本で中断: HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Atg_Dd9CWzwcrOsy3WeTzNm\"}}",
     "created_at": "2026-12-11T17:50:09.146990+09:00"
   },
   {
