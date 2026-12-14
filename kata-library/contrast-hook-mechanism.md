@@ -8,7 +8,7 @@ hook: 「AでなくB」「AなのにB」の対句一文で意外性を提示し�
 engagement: 保存
 funnel_role: 教育・CTA前段
 uses: 3
----
+active: false---
 
 ## 適合する素材の特徴
 
