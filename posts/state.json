@@ -2189,11 +2189,25 @@
       "posted_at": "2026-12-14T09:00:51.923893+09:00"
     },
     "2026-12-14 15:00": {
-      "status": "in_progress",
+      "status": "posted",
       "post_id": "gen-2026-12-14T1500",
-      "posted_ids": [],
-      "attempts": 1,
-      "error": "連投0/4本で中断: HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Atg_Dd9CWzwcrOsy3WeTzNm\"}}"
+      "posted_ids": [
+        "17917121130666464",
+        "18185548663446399",
+        "18064712981799498",
+        "17890452501502968"
+      ],
+      "posted_at": "2026-12-14T21:00:52.562845+09:00"
+    },
+    "2026-12-14 21:00": {
+      "status": "posted",
+      "post_id": "gen-2026-12-14T2100",
+      "posted_ids": [
+        "18110724254366059",
+        "17953319544361467",
+        "17999246196078170"
+      ],
+      "posted_at": "2026-12-14T21:00:52.562845+09:00"
     }
   }
 }

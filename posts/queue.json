@@ -4120,9 +4120,14 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "in_progress",
-    "posted_ids": [],
-    "error": "連投0/4本で中断: HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Atg_Dd9CWzwcrOsy3WeTzNm\"}}",
+    "status": "posted",
+    "posted_ids": [
+      "17917121130666464",
+      "18185548663446399",
+      "18064712981799498",
+      "17890452501502968"
+    ],
+    "error": null,
     "created_at": "2026-12-11T17:50:09.146990+09:00"
   },
   {
@@ -4140,8 +4145,12 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18110724254366059",
+      "17953319544361467",
+      "17999246196078170"
+    ],
     "error": null,
     "created_at": "2026-12-12T18:02:30.319384+09:00"
   },
