@@ -4375,8 +4375,12 @@
     ],
     "cta_type": "note",
     "quote_pinned": true,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18145870000625755",
+      "18136836754697926",
+      "17933496150617495"
+    ],
     "error": null,
     "created_at": "2026-12-15T22:37:24.511697+09:00"
   },
