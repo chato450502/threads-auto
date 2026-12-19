@@ -4473,8 +4473,12 @@
     ],
     "cta_type": "note",
     "quote_pinned": true,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18360811825265431",
+      "18178703974415248",
+      "18483202954189926"
+    ],
     "error": null,
     "created_at": "2026-12-16T17:18:17.384668+09:00"
   },
