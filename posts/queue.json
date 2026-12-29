@@ -5201,8 +5201,12 @@
     ],
     "cta_type": "follow",
     "quote_pinned": false,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "17907372480610132",
+      "18000696624064671",
+      "18115194502926141"
+    ],
     "error": null,
     "created_at": "2026-12-27T06:16:52.806916+09:00"
   },
