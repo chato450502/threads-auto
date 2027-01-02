@@ -5528,8 +5528,11 @@
     ],
     "cta_type": "note",
     "quote_pinned": true,
-    "status": "pending",
-    "posted_ids": [],
+    "status": "posted",
+    "posted_ids": [
+      "18141214145497302",
+      "18152192839655370"
+    ],
     "error": null,
     "created_at": "2026-12-31T08:12:00.621584+09:00"
   },
